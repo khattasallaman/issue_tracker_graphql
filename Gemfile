@@ -30,7 +30,7 @@ gem "bootsnap", require: false
 # gem "rack-cors"
 gem "graphql"
 gem "graphiql-rails", group: :development 
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.21"
 gem "jwt"
 gem "kaminari"
 
